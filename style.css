@@ -1,0 +1,98 @@
+/* page styling */
+
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#f4f4f4;
+  font-family:Arial, sans-serif;
+}
+
+/* container */
+
+.wrapper{
+  text-align:center;
+}
+
+/* envelope */
+
+#envelope{
+  position:relative;
+  width:300px;
+  height:200px;
+  background:#ff6b6b;
+  border-radius:6px;
+  cursor:pointer;
+  overflow:hidden;
+}
+
+/* envelope flap */
+
+.flap{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:#ff8787;
+  clip-path:polygon(0 0,100% 0,50% 55%);
+  transform-origin:top;
+  transition:0.6s ease;
+  z-index:3;
+}
+
+/* letter card */
+
+.letter{
+  position:absolute;
+  width:260px;
+  height:160px;
+  background:white;
+  top:20px;
+  left:20px;
+  border-radius:8px;
+  padding:20px;
+  box-shadow:0 5px 10px rgba(0,0,0,0.2);
+  text-align:center;
+  transition:0.6s ease;
+  z-index:1;
+}
+
+/* text */
+
+.letter h1{
+  color:#ff4d6d;
+  margin-bottom:10px;
+}
+
+.letter p{
+  font-weight:bold;
+  color:#333;
+}
+
+/* envelope open state */
+
+#envelope.open .flap{
+  transform:rotateX(180deg);
+}
+
+#envelope.open .letter{
+  transform:translateY(-120px);
+}
+
+/* button */
+
+button{
+  margin-top:30px;
+  padding:10px 20px;
+  border:none;
+  background:#ff6b6b;
+  color:white;
+  border-radius:6px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#ff4d4d;
+}
